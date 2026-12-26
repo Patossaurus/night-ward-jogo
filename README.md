@@ -75,7 +75,7 @@ Content: jump scares, illness and medical exams. Flashing lights and screen shak
 
 ## Credits
 
-The portraits, close-ups and story frames were generated on a local computer with the FLUX.2 klein 4B model, then cut out, recolored to the game's palette and finished by script. The clinic was modeled and lit in Blender. The code and the game text were written with the help of an AI assistant. Sound, music and voices are synthesized in code, with no AI audio model. Fonts: VT323 (Peter Hull), Silkscreen (Jason Kottke) and Anton (Vernon Adams), under the SIL Open Font License.
+The clinic was modeled and lit in Blender. Sound, music and voices are synthesized in code. Fonts: VT323 (Peter Hull), Silkscreen (Jason Kottke) and Anton (Vernon Adams), under the SIL Open Font License.
 
 ---
 
